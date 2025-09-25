@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    background-image: url("A.png");
+    background-size: cover;  
+    background-position: center; 
+    background-repeat: no-repeat; 
+}
+
+
+.form-box {
+  background:  transparent;
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 600px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Heading */
+.form-box h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-family:'Dancing Script', cursive;
+  color: rgb(111, 243, 148);
+}
+
+/* Inputs */
+.form-box input {
+  width: 75%;
+  padding: 14px;
+  margin: 10px 0;
+  background:linear-gradient(135deg, #ba5ae7, #f581b7);
+  border: none;              /* no border */
+  border-bottom: 2px solid  rgb(111, 243, 148); /* subtle underline */
+  border-radius: 20px;
+  font-size: 16px;
+  font-family: 'Dancing Script', cursive;
+  font-style: italic;
+  color: rgb(111, 243, 148);
+  transition: 0.3s;
+}
+
+.form-box input:focus {
+  border-bottom: 2px solid #ff87c0;
+  outline: none;
+}
+
+/* Button */
+.form-box button {
+  width: 50%;
+  padding: 12px;
+  margin-top: 15px;
+  background: transparent;
+  border: 2px solid rgb(89, 22, 89);
+  border-radius: 10px;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  font-weight: bolder;
+  color: rgb(111, 243, 148);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: #3e3ab6;
+}
+
+/* Error message */
+#error-message {
+  margin-top: 15px;
+  color: red;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
